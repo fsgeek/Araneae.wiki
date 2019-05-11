@@ -28,3 +28,7 @@ Types of spiders as well:
 
 There are over [46,000 types of spiders](https://en.wikipedia.org/wiki/Spider_taxonomy#Table_of_families), so we shouldn't run out of names any time soon.
 
+# Related Information
+
+[Project Goals](https://github.com/fsgeek/Araneae/wiki/Project-Goals) describe the goals of the project.
+[Architecture](https://github.com/fsgeek/Araneae/wiki/Architecture) describes the project's architecture.
