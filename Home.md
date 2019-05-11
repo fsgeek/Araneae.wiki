@@ -1,10 +1,10 @@
-Welcome to the Araneidae wiki!
+Welcome to the Araneae wiki!
 
-# Project Araneidae
+# Project Araneae
 
-Project Araneidae is focused on capturing and presenting _relationships_ in unstructured data.
+Project Araneae is focused on capturing and presenting _relationships_ in unstructured data.
 
-[Araneids](https://en.wikipedia.org/wiki/Orb-weaver_spider) is the formal name for orb-weaving spiders - the most common _type_ of web we generally associate with spiders.  We chose that name because our project is about creating a web of relationships across the data objects within our world.
+[Araneae](https://en.wikipedia.org/wiki/Spider) is the formal name for spiders. While not all spiders create webs, their webs are a distinguishing characteristic.  We chose that name because our project is about creating a web of relationships across the data objects within our world, much like spiders create webs across objects in the real world.  We hope to capture useful information that will help us navigate our body of knowledge more effectively.
 
 # Subprojects
 
@@ -17,10 +17,14 @@ Another option would be to use an appropriate name from the characteristics of t
 
 * Spinneret
 * Silk
-* [stabilimentum](https://en.wikipedia.org/wiki/Web_decorations)
+* [stabilimentum](https://en.wikipedia.org/wiki/Web_decorations) one specific form of the central spider web
+* [chelicerae](https://www.britannica.com/science/chelicera) which terminate in the fangs of the spiders
 
+Types of spiders as well:
 
+* [Loxosceles](https://en.wikipedia.org/wiki/Recluse_spider) - which includes two of the three venomous spiders that can be serious threats to humans (brown recluse and Chilean recluse).
+* [Latrodectus](https://en.wikipedia.org/wiki/Latrodectus) - which includes the black widow spider (one of three that can be serious threats to humans).
+* [Tarantula](https://en.wikipedia.org/wiki/Tarantula) - common name for various large, hairy spiders.  Sometimes kept as pets!  Some tarantulas can live for multiple decades.
 
-There is an [extensive list of araneidae](https://en.wikipedia.org/wiki/List_of_Araneidae_species), with literally hundreds of options from which to choose.
-
+There are over [46,000 types of spiders](https://en.wikipedia.org/wiki/Spider_taxonomy#Table_of_families), so we shouldn't run out of names any time soon.
 
